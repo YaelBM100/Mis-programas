@@ -1,6 +1,6 @@
 # Mis programas
 
-Colección de scripts en Python que desarrollo en mis ratos libres.
+Colección de programas en Python que desarrollo en mis ratos libres.
 
 ## 📂 Contenido del repositorio
 
